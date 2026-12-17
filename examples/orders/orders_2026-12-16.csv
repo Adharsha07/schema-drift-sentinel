@@ -1,0 +1,11 @@
+order_id,customer_ref,order_date,status,amount,currency,coupon_code,channel
+1019,C00027,2026-12-16,placed,19.99,USD,,web
+1020,C00028,2026-12-16,placed,88.00,USD,HOLIDAYSAVINGS2026,web
+1021,C00012,2026-12-16,shipped,45.00,EUR,,app
+1022,C00029,2026-12-15,delivered,13.40,USD,WINTER10,store
+1023,C00030,2026-12-16,placed,560.00,GBP,,web
+1024,C00031,2026-12-16,returned,24.99,USD,,app
+1025,C00032,2026-12-16,placed,9.95,USD,,web
+1026,C00033,2026-12-16,placed,140.00,USD,,web
+1027,C00034,2026-12-16,shipped,61.20,EUR,,app
+1028,C00035,2026-12-16,placed,37.75,USD,,store

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "schema-drift-sentinel"
+version = "0.1.0"
+description = "Data contract and schema drift checks for daily file loads into a warehouse"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+drift-sentinel = "drift_sentinel.cli:main"
+
+[tool.setuptools]
+packages = ["drift_sentinel"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

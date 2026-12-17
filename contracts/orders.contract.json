@@ -1,0 +1,21 @@
+{
+  "table": "orders",
+  "version": 1,
+  "owner": "commerce-data",
+  "primary_key": ["order_id"],
+  "freshness": {"column": "order_date", "max_age_days": 2},
+  "max_quarantine_rate": 0.25,
+  "columns": [
+    {"name": "order_id", "type": "integer", "nullable": false, "minimum": 1,
+     "description": "Order number from the shop system"},
+    {"name": "customer_id", "type": "string", "nullable": false, "pattern": "C\\d{5}",
+     "aliases": ["customer_ref"], "description": "Customer code like C00042"},
+    {"name": "order_date", "type": "date", "nullable": false},
+    {"name": "status", "type": "string", "nullable": false, "max_length": 12,
+     "allowed": ["placed", "shipped", "delivered", "cancelled", "returned"]},
+    {"name": "amount", "type": "number", "nullable": false, "minimum": 0, "maximum": 100000},
+    {"name": "currency", "type": "string", "nullable": false, "allowed": ["USD", "EUR", "GBP"]},
+    {"name": "is_gift", "type": "boolean", "nullable": true},
+    {"name": "coupon_code", "type": "string", "nullable": true, "max_length": 12}
+  ]
+}

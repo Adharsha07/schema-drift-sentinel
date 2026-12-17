@@ -1,0 +1,7 @@
+orderid,customer_ref,order_date,status,amount,currency,coupon_code,channel
+1035,C00042,2026-12-18,placed,23.00,USD,,web
+1036,C00043,2026-12-18,placed,14.90,USD,,app
+1037,C00044,2026-12-18,shipped,99.00,EUR,,web
+1038,C00045,2026-12-18,placed,310.00,USD,,web
+1039,C00046,2026-12-17,delivered,52.75,GBP,,store
+1040,C00047,2026-12-18,placed,18.20,USD,,app

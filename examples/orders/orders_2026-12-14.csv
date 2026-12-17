@@ -1,0 +1,9 @@
+order_id,customer_id,order_date,status,amount,currency,is_gift,coupon_code
+1001,C00011,2026-12-13,placed,49.90,USD,false,
+1002,C00012,2026-12-13,shipped,120.00,USD,true,WINTER10
+1003,C00013,2026-12-13,delivered,15.25,EUR,false,
+1004,C00014,2026-12-14,placed,310.40,GBP,false,
+1005,C00015,2026-12-14,placed,8.99,USD,,
+1006,C00016,2026-12-14,cancelled,0.00,USD,false,
+1007,C00011,2026-12-14,shipped,76.50,USD,true,WINTER10
+1008,C00017,2026-12-14,placed,22.00,EUR,false,
